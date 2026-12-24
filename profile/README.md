@@ -35,7 +35,7 @@ We build what we believe should exist.
 
 A collection of tools and ideas we're bringing to life.
 
-## <img src="./assets/igel-logo.png" alt="Igel logo" height="40" width="40" align="absmiddle" /> Igel
+## <img src="./assets/igel-logo.png" alt="Igel logo" height="40" width="40" align="absmiddle" />&nbsp;Igel
 
 A new generation of Rust development tooling.
 
@@ -47,7 +47,7 @@ Rather than relying on a collection of disconnected tools, Igel brings together 
 
 <br />
 
-## <img src="./assets/devyy-logo.png" alt="Devyy logo" height="40" width="40" align="absmiddle" /> Devyy
+## <img src="./assets/devyy-logo.png" alt="Devyy logo" height="32" width="32" align="absmiddle" />&nbsp;Devyy
 
 Your workspace. Your workflow. Your way of coding.
 
