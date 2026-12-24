@@ -1,0 +1,11 @@
+{
+  "name": "@byinfinite/.github",
+  "version": "0.0.0",
+  "description": "About us",
+  "scripts": {
+    "format": "prettier -w ."
+  },
+  "devDependencies": {
+    "prettier": "^3.10.3"
+  }
+}
