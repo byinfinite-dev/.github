@@ -1,7 +1,7 @@
 <div align="center">
 
 <h1 align="center">
-  <img src="./assets/byinfinite-logo.png" width="50" height="50" align="absmiddle" alt="Devyy icon">&nbsp; byInfinite
+  <img src="./assets/byinfinite-logo.png" width="90" height="90" align="absmiddle" alt="Devyy icon">&nbsp; byInfinite
 </h1>
 
 Contributing to the future of development.
@@ -17,7 +17,7 @@ An independent development team from Germany, building open-source software for 
 </p>
 </div>
 
----
+<br />
 
 # Who we are
 
@@ -29,11 +29,13 @@ From developer tooling and infrastructure to entirely new ways of writing code, 
 
 We build what we believe should exist.
 
+<br />
+
 # Projects
 
 A collection of tools and ideas we're bringing to life.
 
-## <img src="./assets/igel-logo.png" alt="Igel logo" height="32" width="32" align="center" /> Igel
+## <img src="./assets/igel-logo.png" alt="Igel logo" height="40" width="40" align="absmiddle" /> Igel
 
 A new generation of Rust development tooling.
 
@@ -43,9 +45,9 @@ Rather than relying on a collection of disconnected tools, Igel brings together 
 
 [Explore Igel →](https://igl.sh)
 
----
+<br />
 
-## <img src="./assets/devyy-logo.png" alt="Devyy logo" height="32" width="32" align="center" /> Devyy
+## <img src="./assets/devyy-logo.png" alt="Devyy logo" height="40" width="40" align="absmiddle" /> Devyy
 
 Your workspace. Your workflow. Your way of coding.
 
@@ -57,6 +59,8 @@ It combines a powerful editing experience with a built-in coding agent, extensio
 
 ---
 
+<br />
+
 # Open Source
 
 We believe the future of software is something we build together.
@@ -64,6 +68,8 @@ We believe the future of software is something we build together.
 Open source isn't just a way of publishing our projects, it's part of how we approach development. We want our work to be transparent, accessible, and open to ideas from people beyond our own team.
 
 Whether it's reporting a bug, suggesting an improvement, contributing code, or simply trying out something we've built, every bit of involvement is appreciated.
+
+<br />
 
 # Get involved
 
@@ -74,6 +80,8 @@ We'd love to hear from you. Take a look at our projects, explore the code, and b
 Built independently. Shared openly. Always looking forward.
 
 ---
+
+<br />
 
 <div align="center">
 <strong>byInfinite</strong>
